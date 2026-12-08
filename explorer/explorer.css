@@ -1,0 +1,125 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    color: #222;
+}
+
+/* Navigation */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: white;
+}
+
+.header h2 {
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #777;
+    font-size: 14px;
+}
+
+nav a.active {
+    color: #111;
+    font-weight: bold;
+}
+
+/* Introduction */
+.intro {
+    text-align: center;
+    padding: 70px 20px 45px;
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.intro h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.intro > p:last-child {
+    color: #777;
+}
+
+/* Galerie Pinterest */
+.gallery {
+    columns: 3;
+    column-gap: 20px;
+    padding: 20px 7% 60px;
+}
+
+.car-card {
+    break-inside: avoid;
+    margin-bottom: 25px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.car-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+}
+
+.car-card:hover img {
+    transform: scale(1.04);
+}
+
+.car-info {
+    padding: 15px;
+}
+
+.car-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.car-info p {
+    color: #888;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .gallery {
+        columns: 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery {
+        columns: 1;
+    }
+
+    .header {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
